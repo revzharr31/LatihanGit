@@ -9,5 +9,7 @@ package com.mycompany.aritmatikaapp;
  * @author lenovo
  */
 public class Operation {
-    
+    public double sub(double a, double b){
+		return a - b;
+	}
 }
